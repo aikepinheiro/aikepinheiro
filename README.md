@@ -1,6 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=108&color=0E4AA4&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+<img https://capsule-render.vercel.app/api?type=waving&height=110&color=000000&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0E4AA4&width=435&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Aike;Eu+sou+estudante+de+engenharia+de+software+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG" /></a>
 
 <!-- Presentation -->
 <p>
@@ -11,14 +11,14 @@
 
 <!-- Dropdown -->
 <details>
-  <summary> More about me</summary>
+  <summary> Mais sobre mim</summary>
 
   - Tenho 19 anos e sou estudante na Universidade São Judas. Atualmente, tenho conhecimentos em Java e C, mas sigo em constante aprendizado, explorando novas ferramentas e conceitos todos os dias. Como estou no início da minha jornada, meu foco é colocar a mão no código, desenvolver projetos práticos e absorver o máximo de experiência
 
 </details>
 
 <!-- Links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aikepinheiro/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/aikepinheiro/)
  </a>
   <a href="aikemelo@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
