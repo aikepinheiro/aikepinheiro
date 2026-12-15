@@ -1,3 +1,4 @@
+<div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=000000&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60/">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG" /></a>
@@ -59,7 +60,7 @@
     src="https://github-readme-stats-two-omega-43.vercel.app/api?username=aikepinheiro&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
   
----
+<p>
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aikepinheiro/aikepinheiro/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
