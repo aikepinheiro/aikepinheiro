@@ -1,4 +1,4 @@
-<img https://capsule-render.vercel.app/api?type=waving&height=110&color=000000&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=000000&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60/">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG" /></a>
 
@@ -17,7 +17,10 @@
 
 </details>
 
-<!-- Links -->
+<img align="right" alt="" height="190px" src="./src/batman.gif">
+
+<h3 align="left">Conecte-se comigo</h3>
+
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/aikepinheiro/)
  </a>
   <a href="aikemelo@gmail.com">
@@ -26,9 +29,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">Linguagens de Programação</h3>
-
-###
+<h3 align="left">Linguagem de programação</h3>
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="38" alt="java logo"  />
@@ -39,9 +40,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">Ferramentas e estruturas</h3>
-
-###
+<h3 align="left">Ferramentas</h3>
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="38" alt="vscode logo"  />
