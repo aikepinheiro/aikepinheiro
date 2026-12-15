@@ -1,7 +1,7 @@
-<div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=000000&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60/">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG" /></a>
+<div align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Bem+vindo+ao+meu+perfil!" alt="Typing SVG" /></a>
+
 
 <!-- Presentation -->
 <p>
