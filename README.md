@@ -1,8 +1,6 @@
-<!--título-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hello World</h1></summary>
-</div>
+https://capsule-render.vercel.app/api?type=waving&height=108&color=0E4AA4&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0E4AA4&width=435&lines=Ol%C3%A1%2C+meu+nome+%C3%A9+Aike;Eu+sou+estudante+de+engenharia+de+software+" alt="Typing SVG" /></a>
 
 <!-- Presentation -->
 <p>
@@ -25,12 +23,6 @@
   <a href="aikemelo@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
   </a>
-
-  <br clear="both">
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aikepinheiro&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&locale=pt-br" height="150" alt="stats graph" />
-</div>
 
 ###
 
