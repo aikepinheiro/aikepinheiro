@@ -58,21 +58,18 @@
 
 <h3 align="left">GitHub Status</h3>
 
-<p>
+<p align="left">
   <img 
-    align="left" 
     alt="GitHub Stats" 
     height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=aikepinheiro&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=aikepinheiro&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=Estat%C3%ADsticas%20do%20meu%20GitHub"
   />
-  
-<p>
+</p>
+
+<hr>
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aikepinheiro/aikepinheiro/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aikepinheiro/aikepinheiro/pacman-output/breakout-contribution-graph.svg?game=breakout">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/aikepinheiro/aikepinheiro/pacman-output/breakout-contribution-graph.svg?game=breakout">
 </picture>
-
-
