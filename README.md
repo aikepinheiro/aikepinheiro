@@ -25,6 +25,14 @@
   </details>
 </div>
 
+<details>
+    <summary>Portfólio</summary>
+    <ul>
+      <li><a href="https://github.com/aikepinheiro/algebra-linear-matriz">Álgebra Linear — Matriz Transposta e Simetria</a></li>
+      <li><a href="https://github.com/aikepinheiro/gerenciamento-usuarios">API REST + Banco de Dados — Gerenciamento de Usuários </a></li>
+    </ul>
+</details>
+
 <img align="right" alt="" height="260px" src="./src/batman.gif">
 
 <h3 align="left">Conecte-se comigo</h3>
